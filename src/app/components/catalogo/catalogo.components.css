@@ -1,0 +1,36 @@
+/* --- Estilos Generales del Catálogo --- */
+:host {
+    display: block;
+    padding: 40px; /* Espacio alrededor de todo el catálogo */
+    background-color: #f8fafc; /* Color de fondo gris muy suave para toda la página */
+    min-height: 100vh; /* Asegura que cubra toda la pantalla */
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* --- Header del Catálogo --- */
+.header {
+    margin-bottom: 40px;
+    text-align: center; /* Título centrado */
+}
+
+.header h1 {
+    font-size: 2.5rem; /* 40px */
+    font-weight: 800;
+    color: #0f172a; /* Mismo color oscuro que usamos en las cards */
+    margin: 0;
+    letter-spacing: -1px; /* Un toque moderno: letras un poquito más juntas */
+}
+
+/* --- La Grilla (Grid) Mágica --- */
+.grid {
+    display: grid;
+    /* Esto es lo que hace que se acomoden a la derecha automáticamente:
+       - Crea columnas de mínimo 300px.
+       - Si caben más, las pone al lado.
+       - Si no caben, bajan a la siguiente fila. */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    
+    gap: 32px; /* Espacio entre tarjetas (horizontal y vertical) */
+    max-width: 1400px; /* Ancho máximo para que no se estire demasiado en pantallas gigantes */
+    margin: 0 auto; /* Centra la grilla en la página */
+}

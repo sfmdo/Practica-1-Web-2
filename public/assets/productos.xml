@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product>
+        <id>1</id>
+        <name>Audífonos Gamer</name>
+        <price>1250.50</price>
+        <imageUrl>assets/audifonos.jpeg</imageUrl>
+        <category>Sonido</category>
+        <description>Audífonos de alta fidelidad con sonido envolvente 7.1, almohadillas ergonómicas y micrófono con cancelación de ruido ideal para streaming y juegos competitivos.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>2</id>
+        <name>Monitor Gamer 27"</name>
+        <price>4500.00</price>
+        <imageUrl>assets/monitor.jpeg</imageUrl>
+        <category>Pantallas</category>
+        <description>Monitor curvo de 27 pulgadas con tasa de refresco de 144Hz y tiempo de respuesta de 1ms. Colores vibrantes y tecnología FreeSync para una experiencia fluida.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>3</id>
+        <name>Teclado Mecánico RGB</name>
+        <price>899.99</price>
+        <imageUrl>assets/teclado.jpeg</imageUrl>
+        <category>Periféricos</category>
+        <description>Teclado mecánico formato TKL con switches azules táctiles, chasis de aluminio resistente y retroiluminación RGB personalizable tecla por tecla.</description>
+        <inStock>false</inStock>
+    </product>
+</products>
